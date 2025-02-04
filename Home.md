@@ -5,10 +5,13 @@ La recursividad es una técnica fundamental en matemáticas y programación que 
 En matemáticas, la recursividad se utiliza para definir secuencias o estructuras donde cada término se construye a partir de los anteriores. Un ejemplo clásico es el cálculo del factorial de un número entero positivo n, denotado como n!, que se define como el producto de todos los números enteros positivos desde 1 hasta n. Esta definición puede expresarse recursivamente de la siguiente manera:
 
 > Para n > 1: n! = n × (n - 1)! 
+
 > Caso base: 1! = 1
 
 Esta definición establece que el factorial de n es n multiplicado por el factorial de (n - 1), y se detiene cuando n es 1. Otro ejemplo notable es el problema de las Torres de Hanoi, que implica mover una serie de discos entre postes siguiendo reglas específicas. La solución óptima a este problema se logra mediante una estrategia recursiva que descompone el problema en movimientos más simples.
 ## Recursividad en Programación
+
+![image](https://github.com/user-attachments/assets/0bcb76ff-ba26-4253-a1f3-de3fe601db55)
 
 En programación, la recursividad es una técnica en la que una función se llama a sí misma para resolver un problema que puede descomponerse en subproblemas más simples del mismo tipo.or ejemplo, para calcular el factorial de un número en un lenguaje de programación, se puede implementar una función recursiva que siga la misma lógica que la definición matemática:
 
